@@ -1,0 +1,6 @@
+{
+  "name": "深夜暗黑料理王",
+  "description": "Low-poly 風格、怪物顧客、自由實驗合成與食譜圖鑑收集的深夜奇幻料理實驗遊戲。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
